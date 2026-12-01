@@ -21,3 +21,4 @@ This repository provides a simple Python implementation of the cartogram algorit
   for x, y in zip(X.T,Y.T):
     plt.plot(x,y,'k')
   ```
+  ![sample image](img/sample.png)
