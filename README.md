@@ -9,7 +9,7 @@ Original paper
 
 * Prepare a density matrix.
   ```
-  A = np.ones(20,20))
+  A = np.ones((20,20))
   A[5:10,5:10] += 5
   A /= A.sum()
   ```
