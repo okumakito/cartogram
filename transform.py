@@ -38,7 +38,6 @@ def transform(A):
   >>>   plt.plot(x,y,'k')
   >>> for x, y in zip(X.T,Y.T):
   >>>   plt.plot(x,y,'k')
-
   """
   n = len(A)
   d = 1 / (n-1)
