@@ -6,7 +6,7 @@ from numba import jit
 def transform(A):
   """
   This function transforms a density matrix to xy-coordinates
-  based on the Gaster & Newman method (PNAS, 2004).
+  based on the Gastner & Newman method (PNAS, 2004).
 
   Parameter
   ---------
